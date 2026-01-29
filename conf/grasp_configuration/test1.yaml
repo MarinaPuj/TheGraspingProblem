@@ -1,0 +1,23 @@
+# conf/config.yaml
+min_torque: -0.1
+max_torque: 0.1
+
+# Transformació de punts de contacte respecte al base de la mà.
+base_hand_T_contact_point:
+  - [ [0,   1,  0,  0],
+      [0,   0,  1, -5.0],
+      [1,   0,  0,  0],
+      [0,   0,  0,  1] ]
+  - [ [1,   0,  0,  0],
+      [0,   0, -1,  5.0],
+      [0,   1,  0,  0],
+      [0,   0,  0,  1] ]
+
+# Jacobians per cada punt de contacte, de dimensions 3x2
+jacobians:
+  - [ [0,    0],
+      [0.10, 0],
+      [0.20, 0.20] ]
+  - [ [0,    0],
+      [0.10, 0],
+      [-0.20, -0.20] ]
